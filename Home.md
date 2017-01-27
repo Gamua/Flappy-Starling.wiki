@@ -5,4 +5,6 @@ Detailed instructions are going to be part of the book "The Starling Handbook" w
 
 ## Design Resources
 
-I didn't want to put the actual design resources into the repository; instead, you can download them here: [flappy-starling-resources.zip](https://github.com/Gamua/Flappy-Starling/files/432530/flappy-starling-resources.zip)
+I didn't want to put the actual design resources into the repository; instead, you can download them here: [flappy-starling-resources.zip](http://gamua.com/media/starling/handbook/flappy-starling-resources.zip)
+
+The zip-file contains the raw material for all textures, fonts, and audio files that are used in the game.
