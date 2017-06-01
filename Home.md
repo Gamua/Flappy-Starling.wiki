@@ -1,7 +1,7 @@
 # Flappy Starling
 
 This repository shows all the steps to create a _Flappy Bird_-clone with the _Starling Framework_.
-Detailed instructions are going to be part of the book "The Starling Handbook" which is going to come out some time early 2017.
+Detailed instructions are going to be part of the book [The Starling Handbook](https://gamua.com/starling/handbook/).
 
 ## Play it Now
 
